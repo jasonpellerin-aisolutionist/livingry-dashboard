@@ -1,6 +1,6 @@
 {
-  "retrieved_at": "2026-11-24T01:24:41Z",
-  "built_at": "2026-11-24T01:24:42Z",
+  "retrieved_at": "2026-12-01T04:21:54Z",
+  "built_at": "2026-12-01T04:21:55Z",
   "complete_fy": 2025,
   "agencies": [
     {
@@ -68,7 +68,7 @@
     {
       "claim_id": "calories_and_insecurity",
       "verdict": "supported_as_coexistence",
-      "evidence": "United States food supply 3947 kcal per person per day (2023); 10.3% moderate or severe food insecurity in 2023."
+      "evidence": "United States food supply 3950 kcal per person per day (2024); 10.7% moderate or severe food insecurity in 2024."
     },
     {
       "claim_id": "gdp_beside_co2",
