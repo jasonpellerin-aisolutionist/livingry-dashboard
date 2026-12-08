@@ -1,6 +1,6 @@
 {
-  "retrieved_at": "2026-12-01T04:21:54Z",
-  "built_at": "2026-12-01T04:21:55Z",
+  "retrieved_at": "2026-12-08T03:19:01Z",
+  "built_at": "2026-12-08T03:19:02Z",
   "complete_fy": 2025,
   "agencies": [
     {
@@ -63,7 +63,7 @@
     {
       "claim_id": "lockheed_vs_epa",
       "verdict": "magnitude_reported",
-      "evidence": "Largest Lockheed registration in the FY2025 top 15 (LOCKHEED MARTIN CORPORATION, UEI G4KDGE4JFFK7): $34.1B. EPA obligations the same year: $34.3B. Other Lockheed registrations in the top 15, not added: UEI XFJMYSYFJEK4 $11.0B, UEI H7PNSVNN5827 $6.3B."
+      "evidence": "Largest Lockheed registration in the FY2025 top 15 (LOCKHEED MARTIN CORPORATION, UEI G4KDGE4JFFK7): $34.1B. EPA obligations the same year: $34.3B. Other Lockheed registrations in the top 15, not added: UEI XFJMYSYFJEK4 $10.4B, UEI H7PNSVNN5827 $6.1B."
     },
     {
       "claim_id": "calories_and_insecurity",
